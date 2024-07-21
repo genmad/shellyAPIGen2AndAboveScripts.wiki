@@ -17,4 +17,6 @@ Als Faustregel gilt: Berechnen Sie 12W für jeden MPPT, den Ihr Wechselrichter h
 - Berechnen Sie den Wattwert auf der Grundlage des neuen Prozentsatzes, z.B. 2% Prozent des HM-1500 ist 2% x 1500 = 30W.<br/>
 - Geben Sie anschließend diese Zahl (30 W) als Mindestleistungsgrenze ein (anstelle der ursprünglich berechneten 24 W).
 
+Die rechte Spalte zeigt das empfohlene Minimale Leistungslimit fuer viele Wechselrichter:<br/>
+![Minimum Watt Limit Calculation](https://github.com/user-attachments/assets/f2f9c9c5-9033-4aed-b217-51cd3d1f75b8)
 
