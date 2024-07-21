@@ -1,4 +1,5 @@
-**Minimales Leistungslimit:** <br/>
+## Minimales Leistungslimit
+
 Nur wenn er mindestens diesen Wert erzeugen muss, wird der Wechselrichter aktiviert. <br/>
 Andernfalls bleibt der Wechselrichter deaktiviert (gelbe Farbe)<br/>
 VORSICHT!: Bei zu niedrigen Werten (z.B. 10 W) besteht die Gefahr, dass Ihr Wechselrichter „blockiert“ und ein Neustart erforderlich wird.<br/>
@@ -19,4 +20,12 @@ Als Faustregel gilt: Berechnen Sie 12W für jeden MPPT, den Ihr Wechselrichter h
 
 Die rechte Spalte zeigt das empfohlene Minimale Leistungslimit fuer viele Wechselrichter:<br/>
 ![Minimum Watt Limit Calculation](https://github.com/user-attachments/assets/f2f9c9c5-9033-4aed-b217-51cd3d1f75b8)
+
+
+## DPL Dynamic Power Limiter
+
+Der DPL sendet Befehle zur Änderung der Leistung als % Prozent - NICHT als Wert!.<br/>
+Der DPL übergibt den Wert aber als prozentualen Wert mit gleichkommazahl, rechnet also aus 500W beim HM-1500 33,33% und überträgt die. <br/>
+Der Wechselrichter scheint dann aber nur 33% zu verarbeiten.
+
 
